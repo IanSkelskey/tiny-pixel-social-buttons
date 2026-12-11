@@ -23,6 +23,7 @@
 .tps-itch { background-image: url(images/sprites/itch.png); }
 .tps-lexaloffle { background-image: url(images/sprites/lexaloffle.png); }
 .tps-lospec { background-image: url(images/sprites/lospec.png); }
+.tps-soundcloud { background-image: url(images/sprites/soundcloud.png); }
 .tps-outlined.tps-github { background-image: url(images/outlined/sprites/github.png); }
 .tps-outlined.tps-linkedin { background-image: url(images/outlined/sprites/linkedin.png); }
 .tps-outlined.tps-deviantart { background-image: url(images/outlined/sprites/deviantart.png); }
@@ -31,3 +32,4 @@
 .tps-outlined.tps-itch { background-image: url(images/outlined/sprites/itch.png); }
 .tps-outlined.tps-lexaloffle { background-image: url(images/outlined/sprites/lexaloffle.png); }
 .tps-outlined.tps-lospec { background-image: url(images/outlined/sprites/lospec.png); }
+.tps-outlined.tps-soundcloud { background-image: url(images/outlined/sprites/soundcloud.png); }

@@ -23,7 +23,7 @@
   <meta property="og:image" content="https://ianskelskey.github.io/tiny-pixel-social-buttons/og-image.png">
   <meta property="og:image:width" content="1280">
   <meta property="og:image:height" content="640">
-  <meta property="og:image:alt" content="Tiny Pixel Social Buttons: the title above a row of eight pixel art social buttons.">
+  <meta property="og:image:alt" content="Tiny Pixel Social Buttons: the title above a row of pixel art social buttons.">
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Tiny Pixel Social Buttons">
@@ -43,7 +43,7 @@
     /* the banner and bg.png are one scene, so both sit centred at the top at their real size */
     @media (min-width: 960px) { body { background: #14091c url(bg.png) no-repeat top center; } }
     header img { display: block; width: 100%; max-width: 960px; height: auto; margin: 0 auto; image-rendering: pixelated; }
-    main { max-width: 704px; margin: 0 auto; padding: 8px 16px 48px; }
+    main { max-width: 800px; margin: 0 auto; padding: 8px 16px 48px; }
     h1 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
     h2 { font-size: .8rem; letter-spacing: .12em; text-transform: uppercase; color: #ffc4dc; margin: 0 0 16px; }
     p { margin: 0 0 16px; }
@@ -55,8 +55,8 @@
       border: 4px solid #3e163a;
     }
     .row { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 16px; --tps-size: 64px; }
-    /* narrow screens: two rows of four */
-    @media (max-width: 699px) { .row { --tps-size: 48px; max-width: 256px; margin: 0 auto; } }
+    /* narrow screens: wrap to rows of five */
+    @media (max-width: 799px) { .row { --tps-size: 48px; gap: 12px; max-width: 288px; margin: 0 auto; } }
     .cta {
       display: inline-block;
       margin-top: 32px;
@@ -89,28 +89,30 @@
   <section>
     <h2>Original</h2>
     <div class="row">
-      <a class="tps tps-github" aria-label="GitHub" href="https://github.com/IanSkelskey"></a>
-      <span class="tps tps-linkedin" aria-label="LinkedIn" role="img" tabindex="0"></span>
-      <span class="tps tps-deviantart" aria-label="deviantArt" role="img" tabindex="0"></span>
-      <span class="tps tps-youtube" aria-label="YouTube" role="img" tabindex="0"></span>
-      <span class="tps tps-instagram" aria-label="Instagram" role="img" tabindex="0"></span>
-      <a class="tps tps-itch" aria-label="itch.io" href="https://ianskelskey.itch.io"></a>
-      <span class="tps tps-lexaloffle" aria-label="Lexaloffle" role="img" tabindex="0"></span>
-      <a class="tps tps-lospec" aria-label="Lospec" href="https://lospec.com/ianskelskey"></a>
+      <span class="tps tps-github" role="img" tabindex="0" aria-label="GitHub"></span>
+      <span class="tps tps-linkedin" role="img" tabindex="0" aria-label="LinkedIn"></span>
+      <span class="tps tps-deviantart" role="img" tabindex="0" aria-label="deviantArt"></span>
+      <span class="tps tps-youtube" role="img" tabindex="0" aria-label="YouTube"></span>
+      <span class="tps tps-instagram" role="img" tabindex="0" aria-label="Instagram"></span>
+      <span class="tps tps-itch" role="img" tabindex="0" aria-label="itch.io"></span>
+      <span class="tps tps-lexaloffle" role="img" tabindex="0" aria-label="Lexaloffle"></span>
+      <span class="tps tps-lospec" role="img" tabindex="0" aria-label="Lospec"></span>
+      <span class="tps tps-soundcloud" role="img" tabindex="0" aria-label="SoundCloud"></span>
     </div>
   </section>
 
   <section>
     <h2>Outlined</h2>
     <div class="row">
-      <a class="tps tps-outlined tps-github" aria-label="GitHub" href="https://github.com/IanSkelskey"></a>
-      <span class="tps tps-outlined tps-linkedin" aria-label="LinkedIn" role="img" tabindex="0"></span>
-      <span class="tps tps-outlined tps-deviantart" aria-label="deviantArt" role="img" tabindex="0"></span>
-      <span class="tps tps-outlined tps-youtube" aria-label="YouTube" role="img" tabindex="0"></span>
-      <span class="tps tps-outlined tps-instagram" aria-label="Instagram" role="img" tabindex="0"></span>
-      <a class="tps tps-outlined tps-itch" aria-label="itch.io" href="https://ianskelskey.itch.io"></a>
-      <span class="tps tps-outlined tps-lexaloffle" aria-label="Lexaloffle" role="img" tabindex="0"></span>
-      <a class="tps tps-outlined tps-lospec" aria-label="Lospec" href="https://lospec.com/ianskelskey"></a>
+      <span class="tps tps-outlined tps-github" role="img" tabindex="0" aria-label="GitHub"></span>
+      <span class="tps tps-outlined tps-linkedin" role="img" tabindex="0" aria-label="LinkedIn"></span>
+      <span class="tps tps-outlined tps-deviantart" role="img" tabindex="0" aria-label="deviantArt"></span>
+      <span class="tps tps-outlined tps-youtube" role="img" tabindex="0" aria-label="YouTube"></span>
+      <span class="tps tps-outlined tps-instagram" role="img" tabindex="0" aria-label="Instagram"></span>
+      <span class="tps tps-outlined tps-itch" role="img" tabindex="0" aria-label="itch.io"></span>
+      <span class="tps tps-outlined tps-lexaloffle" role="img" tabindex="0" aria-label="Lexaloffle"></span>
+      <span class="tps tps-outlined tps-lospec" role="img" tabindex="0" aria-label="Lospec"></span>
+      <span class="tps tps-outlined tps-soundcloud" role="img" tabindex="0" aria-label="SoundCloud"></span>
     </div>
   </section>
 
@@ -122,7 +124,7 @@
     <p style="margin: 16px 0 0">More options in the <a href="https://github.com/IanSkelskey/tiny-pixel-social-buttons">README</a>.</p>
   </section>
 
-  <a class="cta" href="https://ianskelskey.itch.io/tiny-pixel-social-buttons">Get all 50 on itch.io</a>
+  <a class="cta" href="https://ianskelskey.itch.io/tiny-pixel-social-buttons">Get all 50 free on itch.io</a>
 </main>
 </body>
 </html>
